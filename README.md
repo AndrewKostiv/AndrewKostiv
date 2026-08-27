@@ -1,6 +1,7 @@
 ## Hi there 👋
-[![Boot.dev Learn Linux certificate](https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/dad0378d-3c4b-494a-acc7-8bba7bef22ba.jpeg?v=1787874002)](https://www.boot.dev/certificates/dad0378d-3c4b-494a-acc7-8bba7bef22ba)
+
 <!--
+[![Boot.dev Learn Linux certificate](https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/dad0378d-3c4b-494a-acc7-8bba7bef22ba.jpeg?v=1787874002)](https://www.boot.dev/certificates/dad0378d-3c4b-494a-acc7-8bba7bef22ba)
 **AndrewKostiv/AndrewKostiv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
